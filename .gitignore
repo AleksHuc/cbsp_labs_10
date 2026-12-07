@@ -1,0 +1,28 @@
+# Maven and local Java build output
+/target/
+/out/
+*.class
+
+# Generated lab recordings
+/output/
+
+# Local IDE configuration
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+*.iml
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Local tooling
+/.agents/
+/.codex/
+/.aws/
+
+# Generated student edition
+/cbsp-labs-10-students/
+/cbsp-labs-10-students.zip
